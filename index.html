@@ -1506,6 +1506,13 @@
     .now-playing.playing .vu i{animation:none;height:60%;}
     .np-meta{transition:none;}
   }
+
+  /* tap targets: at least 44px on touch/narrow screens (placed last so it wins over base rules) */
+  @media (pointer:coarse),(max-width:600px){
+    .mode-btn,.reset-btn{min-height:44px;padding-left:14px;padding-right:14px}
+    .np-btn{min-width:44px;min-height:44px}
+    .lang-select{min-height:44px;font-size:16px}
+  }
 </style>
 </head>
 <body>
