@@ -386,6 +386,17 @@
     letter-spacing:.02em;
     white-space:normal;
   }
+  /* link back to the blog article that explains this app */
+  .creator-link{
+    font-family:var(--font-mono);
+    font-size:13px;
+    color:var(--brass);
+    letter-spacing:.02em;
+    text-decoration:underline;
+    text-underline-offset:3px;
+    white-space:nowrap;
+  }
+  .creator-link:hover,.creator-link:focus-visible{color:var(--parchment);}
 
   /* ---------- deck (main split) ---------- */
   .deck{
@@ -1512,6 +1523,7 @@
     .mode-btn,.reset-btn{min-height:44px;padding-left:14px;padding-right:14px}
     .np-btn{min-width:44px;min-height:44px}
     .lang-select{min-height:44px;font-size:16px}
+    .creator-link{display:inline-flex;align-items:center;min-height:44px}
     .vol{height:44px;background:transparent}
     .vol::-webkit-slider-runnable-track{height:3px;background:var(--line);border-radius:2px}
     .vol::-webkit-slider-thumb{width:20px;height:20px;margin-top:-8.5px}
@@ -1544,6 +1556,7 @@
       </button>
       <button type="button" class="hover-speech-btn" id="hoverSpeechBtn" aria-pressed="false" hidden>&#128266;</button>
       <span class="creator-credit">&copy; 2026 加藤竹志 All rights reserved.</span>
+      <a class="creator-link" href="https://nyankokoubou.blogspot.com/2026/10/world-radio.html" target="_blank" rel="noopener">解説・使い方（NYANOVA）</a>
       <select class="lang-select" id="langSelect" aria-label="Language / 言語"></select>
       <div class="status-chip"><span class="status-text status-standby" id="onAirText">STANDBY</span></div>
     </div>
