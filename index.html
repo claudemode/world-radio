@@ -808,19 +808,6 @@ THIS SOFTWARE.
     visibility:visible;
     transition:opacity .6s ease, visibility 0s linear 0s;
   }
-  .speaker-hint{
-    position:absolute;
-    left:50%;
-    bottom:6%;
-    transform:translateX(-50%);
-    font-family:var(--font-mono);
-    font-size:11px;
-    font-weight:600;
-    letter-spacing:.14em;
-    color:var(--brass-dim);
-    white-space:nowrap;
-    text-shadow:0 1px 2px rgba(0,0,0,.6);
-  }
   body.powered-on .speaker-cover{
     opacity:0;
     visibility:hidden;
@@ -1787,9 +1774,7 @@ THIS SOFTWARE.
           <div class="coord-readout-line" id="coordReadoutPos">-- --</div>
           <div class="coord-readout-line" id="coordReadoutClock">--/-- --:--</div>
         </div>
-        <div class="speaker-cover" id="speakerCover" aria-hidden="true">
-          <div class="speaker-hint">&#9211; POWER</div>
-        </div>
+        <div class="speaker-cover" id="speakerCover" aria-hidden="true"></div>
       </div>
 
       <p class="credits" id="creditsText">
